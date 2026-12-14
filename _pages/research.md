@@ -28,6 +28,12 @@ Working papers
 
 **Non causal econometrics**
 
+Gilles De Truchis, Arthur Thomas, Ludivine Vaudrée (2026). Green Bubbles in Bloom: Filtering Speculative Dynamics at Different Growth Rates. <a href="/files/DeTruchis_Thomas_Vaudree_2026_Green_Bubbles_in_Bloom.pdf" download="DeTruchis_Thomas_Vaudree_2026_Green_Bubbles_in_Bloom.pdf">
+  [Working Paper]
+</a> <a href="/files/DeTruchis_Thomas_Vaudree_2026_Green_Bubbles_in_Bloom_supplement.pdf" download="DeTruchis_Thomas_Vaudree_2026_Green_Bubbles_in_Bloom_supplement.pdf">
+  [Online Supplement]
+</a>
+
 Elena Dumitrescu,  Julien Peignon, Arthur Thomas (2026). Tail-aware density forecasting of locally explosive time series: a neural network approach. [[Working Paper]](/files/Dumitrescu_Peignon_Thomas_2026_Tail_Aware_Density_Forecasting.pdf) [[arXiv]](https://arxiv.org/abs/2601.14049) [[Online Appendix]](/files/Dumitrescu_Peignon_Thomas_2026_Tail_Aware_Density_Forecasting_Appendix.pdf) [[Replication Code]](https://github.com/JulienPeignon/MARMA-density-forecasting) *Revise and Resubmit at Journal of Financial Econometrics*
 
 Gilles De Truchis, Fries Sébastien, Arthur Thomas (2025). Forecasting extreme trajectories using semi-norm
