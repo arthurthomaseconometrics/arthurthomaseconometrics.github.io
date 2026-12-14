@@ -100,7 +100,6 @@ Gilles De Truchis, Fries Sébastien, Arthur Thomas (2026). Multivariate seminorm
 
 Eduardo S. Marques,Olivier Massol, Simon Quemin, Arthur Thomas (2026). Decomposing Carbon Prices to Analyze their Determinants: A Causal-Noncausal Application to the EU ETS.
 
-Gilles De Truchis, Arthur Thomas, Ludivine Vaudree (2025), Deconvolution and Filtering of Non-Causal Alpha-Stable Processes.
 
 
 
