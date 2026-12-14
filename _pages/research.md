@@ -69,13 +69,6 @@ Gilles De Truchis, Arthur Thomas, Ludivine Vaudrée (2026). Green Bubbles in Blo
 
 Julien Peignon, Fabrice Rossi, Arthur Thomas (2026). Structural Risk Minimization under the Forecaster's Risk.
 
-**Financial Econometrics**
-
-
-Ilya Archakov, Yannick Le Pen, Zakaria Moussa, Arthur Thomas (2024). Regime Switching for Dynamic EquiCorrelation. <a href="/files/RSDECO.pdf" download="RSDECO.pdf">
-  [Paper]
-</a>
-
 **Energy Economics**
 
 
