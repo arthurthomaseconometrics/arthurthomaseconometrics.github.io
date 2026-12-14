@@ -84,13 +84,6 @@ Aymen Bahrouni, Patrice Geoffron, Arthur Thomas (2026). From Greenium to Energy 
 Olivier Massol, Edouard Civel, Arthur Thomas (2025). Unfair Trade in the Circular Economy? Price Dynamics in Chinese and European Waste to Biofuel Industries (2025). [[Working paper]](https://www.chaireeconomieduclimat.org/wp-content/uploads/2025/05/WP-2025-12.pdf) *Revise and Resubmit at International Economics*
 
 
-Permanent working papers
-=====
-
-Zakaria Moussa, Benoît Sévi, Arthur Thomas (2021). [Real-time demand in U.S. natural gas price forecasting: the role of temperature data](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3880809), USAEE Working Paper No. 21-507, 21 Sep 2021.
-
-
-
 Ongoing works
 =====
 
@@ -101,9 +94,6 @@ Gilles De Truchis, Fries Sébastien, Arthur Thomas (2026). Multivariate seminorm
 Eduardo S. Marques,Olivier Massol, Simon Quemin, Arthur Thomas (2026). Decomposing Carbon Prices to Analyze their Determinants: A Causal-Noncausal Application to the EU ETS.
 
 
+<h5>Permanent working papers</h5>
 
-
-
-
-
-
+<small>Zakaria Moussa, Benoît Sévi, Arthur Thomas (2021). <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3880809">Real-time demand in U.S. natural gas price forecasting: the role of temperature data</a>, USAEE Working Paper No. 21-507, 21 Sep 2021.</small>
