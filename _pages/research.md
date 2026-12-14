@@ -28,7 +28,7 @@ Working papers
 
 **Non causal econometrics**
 
-Elena Dumitrescu,  Julien Peignon, Arthur Thomas (2026). Tail-aware density forecasting of locally explosive time series: a neural network approach. [[Working Paper]](/files/Dumitrescu_Peignon_Thomas_2026_Tail_Aware_Density_Forecasting.pdf) [[arXiv]](https://arxiv.org/abs/2601.14049) [[Online Appendix]](/files/Dumitrescu_Peignon_Thomas_2026_Tail_Aware_Density_Forecasting_Appendix.pdf) [[Replication Code]](https://github.com/JulienPeignon/MARMA-density-forecasting) *Under Review*
+Elena Dumitrescu,  Julien Peignon, Arthur Thomas (2026). Tail-aware density forecasting of locally explosive time series: a neural network approach. [[Working Paper]](/files/Dumitrescu_Peignon_Thomas_2026_Tail_Aware_Density_Forecasting.pdf) [[arXiv]](https://arxiv.org/abs/2601.14049) [[Online Appendix]](/files/Dumitrescu_Peignon_Thomas_2026_Tail_Aware_Density_Forecasting_Appendix.pdf) [[Replication Code]](https://github.com/JulienPeignon/MARMA-density-forecasting) *Revise and Resubmit at Journal of Financial Econometrics*
 
 Gilles De Truchis, Fries Sébastien, Arthur Thomas (2025). Forecasting extreme trajectories using semi-norm
 representations. <a href="/files/DeTruchis_Fries_Thomas_2025_Forecasting_Extreme_Trajectories.pdf" download="DeTruchis_Fries_Thomas_2025_Forecasting_Extreme_Trajectories.pdf">
